@@ -1,1 +1,3 @@
-# janani-kan-it-2324-p-033-lab1
+My Name: Janani Amarasinghe
+Course: HNDIT
+This is my GitHub lab work
